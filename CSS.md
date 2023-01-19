@@ -8,6 +8,7 @@ Vi utgår ifrån Figmas mockup([URL](https://www.figma.com/file/eWwnGR4s1xVx6Ufb
    * --clr-light-700: #D6EAD6;
    * --clr-accent-: #4EE99E;
    * --clr-weather-blue: #35ABED;
+
 Färg och layout är designat med designprincipen 60-30-10 regeln i tanke, alltså en primär, sekundär och en accent färg. Där 60 och 30 utbytbar med dark och light theme. Accenten är grön utav färgteori om hur färger förknipper med färg, där den gröna färgen beskriver 'tillväxt, lojalitet, hälsa, tur, fredlig'. Däremot har dark theme, mer mörk rödaktigt brun färg som förknipper sig med 'stabil, bekväm, natur'
 
 Fonten är ..
