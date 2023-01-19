@@ -1,3 +1,4 @@
+## Bakgrund
 Vi har denna stilen för att vi vill väcka lugnade känslor till användare.  
 ### Mockup
 Vi utgår ifrån Figmas mockup([URL](https://www.figma.com/file/eWwnGR4s1xVx6UfbYPYBo1/Version-hantering---Group-4%3A-Weather-App?node-id=0%3A1&t=Us7RDk6nyJq2rXXa-1)) och färgkoderna är:   
