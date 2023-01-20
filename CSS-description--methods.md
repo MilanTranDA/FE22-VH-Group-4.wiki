@@ -4,7 +4,7 @@
 
 ## dis
 
-´´´css
+```css
 .Container{
     display: grid;
 }
@@ -13,7 +13,7 @@
     display: flex;
 }
 
-´´´
+```
 
 
 
