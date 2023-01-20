@@ -1,6 +1,3 @@
-## Bakgrund
-Vi har denna stilen för att väcka lugnade känslor till användare, samt göra det lättläst för användares skull. 
-
 ### Wireframe
 Det första dagen så har gruppen bestämt hur interaktionen är med weatherappen och grund layouten ska vara.
 ![Wireframes](https://github.com/MilanTranDA/FE22-VH-Group-4/blob/9dcf3611e8a0e01460c9c30fac752cdcfe2936f1/images/IMG_0600.jpg)
@@ -17,7 +14,9 @@ Vi utgår ifrån mockup på Figma prototyp([URL](https://www.figma.com/file/eWwn
 
 ***
 På grund av korta tidsperiod för uppgiften, så kunde vi inte göra en design style guide, med mer etablerat, spacing, font eller färg som kunde inte göras i den korta tiden.
-## Färg, 60-30-10
+## Färgval, 60-30-10
+Vi har denna stilen för att väcka lugnade känslor till användare, samt göra det lättläst för användares skull. 
+
 Färg och layout är designat med designprincipen **60-30-10 regeln** i tanke, alltså en primär, sekundär och en accent färg. Där 60% och 30% är utbytbar med dark och light theme. Accenten är grön utav färgteori om hur känslor förknipper sig med färg, där den gröna färgen beskriver 'tillväxt, lojalitet, hälsa, tur, fredlig'. Däremot har dark theme, mer mörk rödaktigt brun färg som förknipper sig med 'stabil, bekväm, natur'
 
 ##Typografi
