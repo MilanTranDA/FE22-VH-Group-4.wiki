@@ -9,7 +9,9 @@ Vi utgår ifrån Figmas mockup([URL](https://www.figma.com/file/eWwnGR4s1xVx6Ufb
    * --clr-light-700: #D6EAD6;
    * --clr-accent-: #4EE99E;
    * --clr-weather-blue: #35ABED;
+På grund av korta tidsperiod för uppgiften, så kunde vi inte göra en design style guide, med mer etablerat, spacing, font eller färg som ska göras. 
 ### Färg, 60-30-10
-Färg och layout är designat med designprincipen **60-30-10 regeln** i tanke, alltså en primär, sekundär och en accent färg. Där 60 och 30 utbytbar med dark och light theme. Accenten är grön utav färgteori om hur känslor förknipper sig med färg, där den gröna färgen beskriver 'tillväxt, lojalitet, hälsa, tur, fredlig'. Däremot har dark theme, mer mörk rödaktigt brun färg som förknipper sig med 'stabil, bekväm, natur'
+Färg och layout är designat med designprincipen **60-30-10 regeln** i tanke, alltså en primär, sekundär och en accent färg. Där 60% och 30% är utbytbar med dark och light theme. Accenten är grön utav färgteori om hur känslor förknipper sig med färg, där den gröna färgen beskriver 'tillväxt, lojalitet, hälsa, tur, fredlig'. Däremot har dark theme, mer mörk rödaktigt brun färg som förknipper sig med 'stabil, bekväm, natur'
 
-Fonten använder vi den default font från Figma, eftersom vi har inte lagt tid till typografi och eftersom  
+###Typografi
+Fonten använder vi den default font från Figma, eftersom vi har inte lagt tid till typografi och eftersom så länge det ser inte ut som web design från 1990-talet så skippade vi typografi design i webbsidan. Majoritet av tiden var lagt i layout och färgen under den korta tidsperiod som man fick för uppgiften. 
