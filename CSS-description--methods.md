@@ -18,7 +18,7 @@
 Vi har använt oss av display flex och display grid för att sätta positionen för den information vi har erhållit från API:et.
 detta är då mer på första sidan.
 
-# Responsive 
+## Responsive 
 ```
 @media (min-width: 768px) {
 
