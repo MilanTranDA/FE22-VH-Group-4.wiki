@@ -3,7 +3,7 @@ Vi har denna stilen för att väcka lugnade känslor till användare, samt göra
 
 ### Wireframe
 Det första dagen så har gruppen bestämt hur interaktionen är med weatherappen och grund layouten ska vara.
-![Wireframes](https://github.com/MilanTranDA/FE22-VH-Group-4/blob/9dcf3611e8a0e01460c9c30fac752cdcfe2936f1/images/IMG_0600.jpg)images/IMG_0600.jpg)
+![Wireframes](https://github.com/MilanTranDA/FE22-VH-Group-4/blob/9dcf3611e8a0e01460c9c30fac752cdcfe2936f1/images/IMG_0600.jpg)
 
 ## Mockup
 Vi utgår ifrån mockup på Figma prototyp([URL](https://www.figma.com/file/eWwnGR4s1xVx6UfbYPYBo1/Version-hantering---Group-4%3A-Weather-App?node-id=0%3A1&t=Us7RDk6nyJq2rXXa-1)) och färgkoderna är:   
