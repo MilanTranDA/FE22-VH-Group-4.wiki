@@ -1,5 +1,5 @@
 ## Bakgrund
-Vi har denna stilen för att vi vill väcka lugnade känslor till användare.  
+Vi har denna stilen för att vi vill väcka lugnade känslor till användare, samt göra det lättläst för användares skull. 
 ### Mockup
 Vi utgår ifrån Figmas mockup([URL](https://www.figma.com/file/eWwnGR4s1xVx6UfbYPYBo1/Version-hantering---Group-4%3A-Weather-App?node-id=0%3A1&t=Us7RDk6nyJq2rXXa-1)) och färgkoderna är:   
    *  --clr-dark-100-: #4E4450;
@@ -12,4 +12,4 @@ Vi utgår ifrån Figmas mockup([URL](https://www.figma.com/file/eWwnGR4s1xVx6Ufb
 ### Färg, 60-30-10
 Färg och layout är designat med designprincipen **60-30-10 regeln** i tanke, alltså en primär, sekundär och en accent färg. Där 60 och 30 utbytbar med dark och light theme. Accenten är grön utav färgteori om hur känslor förknipper sig med färg, där den gröna färgen beskriver 'tillväxt, lojalitet, hälsa, tur, fredlig'. Däremot har dark theme, mer mörk rödaktigt brun färg som förknipper sig med 'stabil, bekväm, natur'
 
-Fonten är ..
+Fonten använder vi den default font från Figma, eftersom vi har inte lagt tid till typografi och eftersom  
