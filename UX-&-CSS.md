@@ -3,7 +3,7 @@ Vi har denna stilen för att väcka lugnade känslor till användare, samt göra
 
 ###Wireframe
 Det första dagen så har gruppen bestämt hur interaktionen är med weatherappen och grund layouten ska vara.
-<img width="500" src="images/IMG_0600.jpg"/>
+<img width="500" src="./images/IMG_0600.jpg"/>
 
 ## Mockup
 Vi utgår ifrån mockup på Figma prototyp([URL](https://www.figma.com/file/eWwnGR4s1xVx6UfbYPYBo1/Version-hantering---Group-4%3A-Weather-App?node-id=0%3A1&t=Us7RDk6nyJq2rXXa-1)) och färgkoderna är:   
