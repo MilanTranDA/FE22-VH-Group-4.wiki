@@ -1,7 +1,7 @@
 ## Bakgrund
 Vi har denna stilen för att väcka lugnade känslor till användare, samt göra det lättläst för användares skull. 
 
-###Wireframe
+### Wireframe
 Det första dagen så har gruppen bestämt hur interaktionen är med weatherappen och grund layouten ska vara.
 <img width="500" src="./images/IMG_0600.jpg"/>
 
