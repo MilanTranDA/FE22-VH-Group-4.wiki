@@ -16,7 +16,7 @@ Vi utgår ifrån mockup på Figma prototyp([URL](https://www.figma.com/file/eWwn
    * --clr-weather-blue: #35ABED;
 
 ***
-På grund av korta tidsperiod för uppgiften, så kunde vi inte göra en design style guide, med mer etablerat, spacing, font eller färg som ska göras.
+På grund av korta tidsperiod för uppgiften, så kunde vi inte göra en design style guide, med mer etablerat, spacing, font eller färg som kunde inte göras i den korta tiden.
 ## Färg, 60-30-10
 Färg och layout är designat med designprincipen **60-30-10 regeln** i tanke, alltså en primär, sekundär och en accent färg. Där 60% och 30% är utbytbar med dark och light theme. Accenten är grön utav färgteori om hur känslor förknipper sig med färg, där den gröna färgen beskriver 'tillväxt, lojalitet, hälsa, tur, fredlig'. Däremot har dark theme, mer mörk rödaktigt brun färg som förknipper sig med 'stabil, bekväm, natur'
 
