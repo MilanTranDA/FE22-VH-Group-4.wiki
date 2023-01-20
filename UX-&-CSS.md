@@ -17,6 +17,7 @@ På grund av korta tidsperiod för uppgiften, så kunde vi inte göra en design 
 ## Färgval, 60-30-10
 Vi har denna stilen för att väcka lugnade känslor till användare, samt göra det lättläst för användares skull. 
 
+##Färg, 60-30-10
 Färg och layout är designat med designprincipen **60-30-10 regeln** i tanke, alltså en primär, sekundär och en accent färg. Där 60% och 30% är utbytbar med dark och light theme. Accenten är grön utav färgteori om hur känslor förknipper sig med färg, där den gröna färgen beskriver 'tillväxt, lojalitet, hälsa, tur, fredlig'. Däremot har dark theme, mer mörk rödaktigt brun färg som förknipper sig med 'stabil, bekväm, natur'
 
 ##Typografi
