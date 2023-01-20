@@ -19,14 +19,12 @@ Vi har använt oss av display flex och display grid för att sätta positionen f
 detta är då mer på första sidan.
 
 # Responsive 
-
-hem sidan är också responsive då vi har använt os av.
- 
 ```
 @media (min-width: 768px) {
 
     
 }
 ```
-
+Denna hemsida är också responsiv, eftersom vi har lagt till olika breakpoints för att den ska passa för båda desktop och mobila enheter.
+ 
 
